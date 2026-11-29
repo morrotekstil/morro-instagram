@@ -4,7 +4,7 @@
   "paylasimlar": [
     {
       "saat": "10:30",
-      "durum": "bekliyor",
+      "durum": "paylaşıldı",
       "tur": "gonderi",
       "grup": "diger",
       "marka": "ALFASA",
@@ -63,7 +63,11 @@
       "manken_silindi": false,
       "hikaye_url": null,
       "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1807/prod/QC_ENRICHMENT/20251229/18/601e0284-ef9b-3e9d-a9a9-10bd04be4d85/1_org_zoom.jpg",
-      "link": "https://www.trendyol.com/alfasa/neon-biye-detayli-spor-tesettu-r-mayo-p-814627259?merchantId=1123267&filterOverPriceListings=false"
+      "link": "https://www.trendyol.com/alfasa/neon-biye-detayli-spor-tesettu-r-mayo-p-814627259?merchantId=1123267&filterOverPriceListings=false",
+      "reels": true,
+      "paylasim_saati": "2026-11-29T10:32+03:00",
+      "media_id": "18390505606233762",
+      "permalink": "https://www.instagram.com/reel/DgUTLo5y8mg/"
     },
     {
       "saat": "13:00",
