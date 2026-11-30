@@ -4,7 +4,7 @@
   "paylasimlar": [
     {
       "saat": "10:30",
-      "durum": "bekliyor",
+      "durum": "kaçırıldı (saati geçti)",
       "tur": "gonderi",
       "grup": "diger",
       "marka": "Bolero",
@@ -67,7 +67,7 @@
     },
     {
       "saat": "13:00",
-      "durum": "bekliyor",
+      "durum": "kaçırıldı (saati geçti)",
       "tur": "gonderi",
       "grup": "morro",
       "marka": "MORRO",
@@ -121,7 +121,7 @@
     },
     {
       "saat": "16:30",
-      "durum": "bekliyor",
+      "durum": "kaçırıldı (saati geçti)",
       "tur": "gonderi",
       "grup": "diger",
       "marka": "ALFASA",
@@ -176,7 +176,7 @@
     },
     {
       "saat": "19:30",
-      "durum": "bekliyor",
+      "durum": "paylaşıldı",
       "tur": "gonderi",
       "grup": "morro",
       "marka": "MORRO",
@@ -216,7 +216,11 @@
       "manken_silindi": true,
       "hikaye_url": null,
       "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1986/prod/QC_PREP/20261022/18/aa903a15-749f-36b4-b53f-bd0263ee591c/1_org_zoom.jpg",
-      "link": "https://www.trendyol.com/morro/kadin-ribana-pamuklu-bato-ku-lot-12-li-paket-asorti-renkli-yu-ksek-esnek-gu-nlu-k-i-c-giyim-seti-p-1221424438?merchantId=1123267&filterOverPriceListings=false"
+      "link": "https://www.trendyol.com/morro/kadin-ribana-pamuklu-bato-ku-lot-12-li-paket-asorti-renkli-yu-ksek-esnek-gu-nlu-k-i-c-giyim-seti-p-1221424438?merchantId=1123267&filterOverPriceListings=false",
+      "reels": true,
+      "paylasim_saati": "2026-11-30T19:32+03:00",
+      "media_id": "17995274430080772",
+      "permalink": "https://www.instagram.com/reel/DgX1xI3hH1R/"
     },
     {
       "saat": "21:30",
