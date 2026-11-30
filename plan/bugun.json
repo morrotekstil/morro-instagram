@@ -4,7 +4,7 @@
   "paylasimlar": [
     {
       "saat": "10:30",
-      "durum": "bekliyor",
+      "durum": "paylaşıldı",
       "tur": "gonderi",
       "grup": "diger",
       "marka": "Bolero",
@@ -59,7 +59,11 @@
       "manken_silindi": false,
       "hikaye_url": null,
       "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1926/prod/QC_PREP/20260811/13/7daff196-db5b-3c11-9f7f-d22eb906d0b5/1_org_zoom.jpg",
-      "link": "https://www.trendyol.com/bolero/erkek-penye-atlet-beyaz-p-1089526184?merchantId=1123267&filterOverPriceListings=false"
+      "link": "https://www.trendyol.com/bolero/erkek-penye-atlet-beyaz-p-1089526184?merchantId=1123267&filterOverPriceListings=false",
+      "reels": true,
+      "paylasim_saati": "2026-11-30T10:33+03:00",
+      "media_id": "18123118441756750",
+      "permalink": "https://www.instagram.com/reel/DgW4FiDIjkk/"
     },
     {
       "saat": "13:00",
