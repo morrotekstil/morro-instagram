@@ -316,7 +316,7 @@
     },
     {
       "saat": "16:30",
-      "durum": "bekliyor",
+      "durum": "paylaşıldı",
       "tur": "gonderi",
       "grup": "diger",
       "marka": "ALFASA",
@@ -359,7 +359,11 @@
       "manken_silindi": false,
       "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-7-hikaye.jpg",
       "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1807/prod/QC_ENRICHMENT/20251229/17/7772d7ec-24cb-342d-81e3-6e8b1505d794/1_org_zoom.jpg",
-      "link": "https://www.trendyol.com/alfasa/vivora-toplamali-yarim-kol-yari-kapali-mayo-p-902082712?merchantId=1123267&filterOverPriceListings=false"
+      "link": "https://www.trendyol.com/alfasa/vivora-toplamali-yarim-kol-yari-kapali-mayo-p-902082712?merchantId=1123267&filterOverPriceListings=false",
+      "reels": true,
+      "paylasim_saati": "2026-12-01T16:32+03:00",
+      "media_id": "18361699999222976",
+      "permalink": "https://www.instagram.com/reel/DgaGD0-Bo0Z/"
     },
     {
       "grup": "diger",
