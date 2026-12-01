@@ -192,7 +192,7 @@
     },
     {
       "saat": "13:00",
-      "durum": "bekliyor",
+      "durum": "paylaşıldı",
       "tur": "gonderi",
       "grup": "morro",
       "marka": "MORRO",
@@ -242,7 +242,13 @@
       "manken_silindi": false,
       "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-1-hikaye.jpg",
       "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1993/prod/QC_ENRICHMENT/20261028/02/a1c076b4-4134-37d0-b95f-33848360345c/1_org_zoom.jpg",
-      "link": "https://www.trendyol.com/morro/kadin-yu-ksek-bel-pileli-genis-pac-a-krep-kumas-pantolon-kahverengi-p-1193781064?merchantId=1123267&filterOverPriceListings=false"
+      "link": "https://www.trendyol.com/morro/kadin-yu-ksek-bel-pileli-genis-pac-a-krep-kumas-pantolon-kahverengi-p-1193781064?merchantId=1123267&filterOverPriceListings=false",
+      "reels": true,
+      "hikaye_id": "18040589672655508",
+      "hikaye_video": true,
+      "paylasim_saati": "2026-12-01T13:03+03:00",
+      "media_id": "18088004129714039",
+      "permalink": "https://www.instagram.com/reel/DgZuBPlBPl0/"
     },
     {
       "grup": "morro",
