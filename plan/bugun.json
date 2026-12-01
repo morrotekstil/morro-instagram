@@ -1,183 +1,8 @@
 {
-  "tarih": "2026-11-30",
-  "olusturma": "2026-11-30T18:10+03:00",
+  "tarih": "2026-12-01",
+  "olusturma": "2026-12-01T07:01+03:00",
   "paylasimlar": [
     {
-      "saat": "10:30",
-      "durum": "kaçırıldı (saati geçti)",
-      "tur": "gonderi",
-      "grup": "diger",
-      "marka": "Bolero",
-      "urun_id": "BLR-M37~Çok Renkli",
-      "model": "BLR-M37",
-      "baslik": "Kadın 3'lü Pamuk Slip Külot Düz ve Leopar Desenli",
-      "kategori": "Külot",
-      "fiyat": 396.1,
-      "liste_fiyat": 499.99,
-      "stok": 240,
-      "etiket": "%21 İNDİRİM",
-      "aciklama": "Kadın 3'lü Pamuk Slip Külot Düz ve Leopar Desenli\n\nİç giyimde kalite fark yaratır.\n\nPamuklu, nefes alan kumaşı cildi rahatlatır, gün boyu ferah hissettirir.\n\n✨ Ürün özellikleri\n🎨 Renk: Çok Renkli, Kalp Desenli\n📏 Beden: XL, M, L, S\n🧵 Kumaş içeriği: %95 Pamuk - %5 Polyamid\n🪡 Kumaş tipi: Örme\n📦 Paket içeriği: 3'lü\n👕 Kalıp: Slip\n📐 Bel: Normal Bel\n✅ Ek Özellik: Ek Özellik Mevcut Değil\n\n💡 Bakım: 40 derecede, benzer renklerle yıkayın.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nEn çok hangi rengi kullanıyorsun? 👇\n\n#külot #pamukluiçgiyim #içgiyim #kadıngiyim #morroicgiyim",
-      "detaylar": [
-        [
-          "Renk",
-          "Çok Renkli, Kalp Desenli"
-        ],
-        [
-          "Beden",
-          "XL, M, L, S"
-        ],
-        [
-          "Kumaş içeriği",
-          "%95 Pamuk - %5 Polyamid"
-        ],
-        [
-          "Kumaş tipi",
-          "Örme"
-        ],
-        [
-          "Paket içeriği",
-          "3'lü"
-        ],
-        [
-          "Kalıp",
-          "Slip"
-        ],
-        [
-          "Bel",
-          "Normal Bel"
-        ],
-        [
-          "Ek Özellik",
-          "Ek Özellik Mevcut Değil"
-        ]
-      ],
-      "gorsel": "media/2026-11-30-6-1.jpg",
-      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-6-1.jpg",
-      "gorsel_urls": [
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-6-1.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-6-2.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-6-3.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-6-4.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-6-5.jpg"
-      ],
-      "manken_silindi": true,
-      "hikaye_url": null,
-      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1962/prod/QC_ENRICHMENT/20260924/17/7941ba3e-3b1b-37b4-9e81-71f012b35afa/1_org_zoom.jpg",
-      "link": "https://www.trendyol.com/bolero/kadin-3-lu-pamuk-slip-ku-lot-du-z-ve-leopar-desenli-p-991443073?merchantId=1123267&filterOverPriceListings=false"
-    },
-    {
-      "saat": "13:00",
-      "durum": "kaçırıldı (saati geçti)",
-      "tur": "gonderi",
-      "grup": "morro",
-      "marka": "MORRO",
-      "urun_id": "7894-1~Çok Renkli",
-      "model": "7894-1",
-      "baslik": "Kadın siyah Klasik Yüksek Bel Rahat Kesim Ofis ve Günlük Pantolon",
-      "kategori": "Pantolon",
-      "fiyat": 1500.0,
-      "liste_fiyat": 1500.0,
-      "stok": 791,
-      "etiket": "MORRO",
-      "aciklama": "Kadın siyah Klasik Yüksek Bel Rahat Kesim Ofis ve Günlük Pantolon\n\nHem şık hem rahat bir pantolon gardıropta her zaman kurtarıcıdır.\n\nMevsim geçişlerinde ve kış aylarında kat kat giyime uygun; ister topukluyla ister spor ayakkabıyla giy.\n\n✨ Ürün özellikleri\n🎨 Renk: Siyah\n📏 Beden: L, XL, S, M\n🪡 Kumaş tipi: Örme\n👕 Kalıp: Yüksek Bel\n📐 Bel: Yüksek Bel\n👖 Paça Tipi: Düz Paça\n\n💡 Geniş paça modelleri topuklu ayakkabıyla boyu daha uzun gösterir.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nOfiste mi, günlükte mi? Sen nerede giyerdin? 👇\n\n#kadınpantolon #pantolon #kombin #kadıngiyim #morro",
-      "detaylar": [
-        [
-          "Renk",
-          "Siyah"
-        ],
-        [
-          "Beden",
-          "L, XL, S, M"
-        ],
-        [
-          "Kumaş tipi",
-          "Örme"
-        ],
-        [
-          "Kalıp",
-          "Yüksek Bel"
-        ],
-        [
-          "Bel",
-          "Yüksek Bel"
-        ],
-        [
-          "Paça Tipi",
-          "Düz Paça"
-        ]
-      ],
-      "gorsel": "media/2026-11-30-1-1.jpg",
-      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-1-1.jpg",
-      "gorsel_urls": [
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-1-1.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-1-2.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-1-3.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-1-4.jpg"
-      ],
-      "manken_silindi": false,
-      "hikaye_url": null,
-      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1950/prod/QC_PREP/20260831/00/8d6aff64-c0a5-39c7-a146-3a42ebe67488/1_org_zoom.jpg",
-      "link": "https://www.trendyol.com/morro/kadin-siyah-klasik-yu-ksek-bel-rahat-kesim-ofis-ve-gu-nlu-k-pantolon-p-1193781909?merchantId=1123267&filterOverPriceListings=false"
-    },
-    {
-      "saat": "16:30",
-      "durum": "kaçırıldı (saati geçti)",
-      "tur": "gonderi",
-      "grup": "diger",
-      "marka": "ALFASA",
-      "urun_id": "ALF25315~Lacivert",
-      "model": "ALF25315",
-      "baslik": "Crop Görünümlü Şapkalı Rahat Tesettür Mayo",
-      "kategori": "Tesettür Mayo",
-      "fiyat": 1747.25,
-      "liste_fiyat": 2599.9,
-      "stok": 30,
-      "etiket": "%33 İNDİRİM",
-      "aciklama": "Crop Görünümlü Şapkalı Rahat Tesettür Mayo\n\nGünlük hayatın vazgeçilmez parçası.\n\nKaliteli kumaşı ve özenli dikişleriyle uzun süre ilk günkü gibi kalır.\n\n✨ Ürün özellikleri\n🎨 Renk: İndigo\n📏 Beden: S, XL, L, 2XL, M, 3XL\n🧵 Kumaş içeriği: Polyester\n👔 Yaka Tipi: Kapüşonlu\n💪 Kol Boyu: Uzun\n\n💡 Hediye fikri: Sevdiklerine pratik ve işe yarar bir hediye.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nBu ürünü kime hediye ederdin? Etiketle 👇\n\n#içgiyim #evgiyim #rahatgiyim #morroicgiyim #trendyol",
-      "detaylar": [
-        [
-          "Renk",
-          "İndigo"
-        ],
-        [
-          "Beden",
-          "S, XL, L, 2XL, M, 3XL"
-        ],
-        [
-          "Kumaş içeriği",
-          "Polyester"
-        ],
-        [
-          "Kumaş tipi",
-          "Belirtilmemiş"
-        ],
-        [
-          "Yaka Tipi",
-          "Kapüşonlu"
-        ],
-        [
-          "Kol Boyu",
-          "Uzun"
-        ]
-      ],
-      "gorsel": "media/2026-11-30-7-1.jpg",
-      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-7-1.jpg",
-      "gorsel_urls": [
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-7-1.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-7-2.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-7-3.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-7-4.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-7-5.jpg"
-      ],
-      "manken_silindi": false,
-      "hikaye_url": null,
-      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1807/prod/QC_ENRICHMENT/20251229/18/5e401bab-4dbc-3dbc-b25f-24da7abcf884/1_org_zoom.jpg",
-      "link": "https://www.trendyol.com/alfasa/crop-go-ru-nu-mlu-s-apkali-rahat-tesettu-r-mayo-p-902026245?merchantId=1123267&filterOverPriceListings=false"
-    },
-    {
-      "saat": "19:30",
-      "durum": "paylaşıldı",
-      "tur": "gonderi",
       "grup": "morro",
       "marka": "MORRO",
       "urun_id": "9571-1~Çok Renkli",
@@ -188,7 +13,12 @@
       "liste_fiyat": 1134.26,
       "stok": 600,
       "etiket": "MORRO",
-      "aciklama": "Kadın Ribana Pamuklu Bato Külot 12'li Paket Asorti Renkli Yüksek Esnek Günlük İç Giyim Seti\n\nEvde rahatlık, dışarıda şıklık.\n\nRahat kalıbı hareket özgürlüğü sağlar; hem uyurken hem evde ideal.\n\n✨ Ürün özellikleri\n🎨 Renk: Çok renkli\n📏 Beden: 3XL, XL, 2XL\n🪡 Kumaş tipi: Dokuma\n📐 Bel: Yüksek Bel\n\n💡 Hediye fikri: Sevdiklerine rahat bir ev takımı hediye et.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nŞort mu, uzun alt mı? 👇\n\n#şorttakım #evgiyim #rahatgiyim #kadıngiyim #morro",
+      "gorsel": "media/2026-11-30-2-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-2-1.jpg",
+      "gorsel_urls": [
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-2-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-2-2.jpg"
+      ],
       "detaylar": [
         [
           "Renk",
@@ -207,25 +37,200 @@
           "Yüksek Bel"
         ]
       ],
-      "gorsel": "media/2026-11-30-2-1.jpg",
-      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-2-1.jpg",
-      "gorsel_urls": [
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-2-1.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-2-2.jpg"
-      ],
-      "manken_silindi": true,
-      "hikaye_url": null,
-      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1986/prod/QC_PREP/20261022/18/aa903a15-749f-36b4-b53f-bd0263ee591c/1_org_zoom.jpg",
+      "aciklama": "Kadın Ribana Pamuklu Bato Külot 12'li Paket Asorti Renkli Yüksek Esnek Günlük İç Giyim Seti\n\nEvde rahatlık, dışarıda şıklık.\n\nRahat kalıbı hareket özgürlüğü sağlar; hem uyurken hem evde ideal.\n\n✨ Ürün özellikleri\n🎨 Renk: Çok renkli\n📏 Beden: 3XL, XL, 2XL\n🪡 Kumaş tipi: Dokuma\n📐 Bel: Yüksek Bel\n\n💡 Hediye fikri: Sevdiklerine rahat bir ev takımı hediye et.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nŞort mu, uzun alt mı? 👇\n\n#şorttakım #evgiyim #rahatgiyim #kadıngiyim #morro",
       "link": "https://www.trendyol.com/morro/kadin-ribana-pamuklu-bato-ku-lot-12-li-paket-asorti-renkli-yu-ksek-esnek-gu-nlu-k-i-c-giyim-seti-p-1221424438?merchantId=1123267&filterOverPriceListings=false",
-      "reels": true,
-      "paylasim_saati": "2026-11-30T19:32+03:00",
-      "media_id": "17995274430080772",
-      "permalink": "https://www.instagram.com/reel/DgX1xI3hH1R/"
+      "permalink": "https://www.instagram.com/reel/DgX1xI3hH1R/",
+      "kaynak_ref": "2026-11-30#19:30",
+      "saat": "09:30",
+      "durum": "bekliyor",
+      "tur": "hikaye",
+      "kaynak": "reels_tekrar",
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-2-1.jpg"
     },
     {
-      "saat": "21:30",
-      "durum": "paylaşıldı",
+      "saat": "10:30",
+      "durum": "bekliyor",
       "tur": "gonderi",
+      "grup": "diger",
+      "marka": "Arnetta",
+      "urun_id": "AR3732-A~Bordo",
+      "model": "AR3732-A",
+      "baslik": "Holidays Party Anne Kız %100 Pamuk Bordo Uzun Kol Pijama Takım AR3732-A-V1",
+      "kategori": "Pijama Takımı",
+      "fiyat": 941.49,
+      "liste_fiyat": 1650.0,
+      "stok": 14,
+      "etiket": "%43 İNDİRİM",
+      "aciklama": "Holidays Party Anne Kız %100 Pamuk Bordo Uzun Kol Pijama Takım AR3732-A-V1\n\nEvde geçen saatler en rahat haliyle geçmeli.\n\nYumuşak dokusu ve rahat kalıbıyla hem uyurken hem de evde vakit geçirirken üzerinde olduğunu unutursun.\n\n✨ Ürün özellikleri\n🎨 Renk: Bordo\n📏 Beden: 13-14 Yaş, 9-10 Yaş, 8-9 Yaş, 10-11 Yaş, 7-8 Yaş, S, 6-7 Yaş, M, XL, 5-6 Yaş\n🧵 Kumaş içeriği: 100% Pamuk\n🪡 Kumaş tipi: Dokuma\n👕 Kalıp: Regular\n📐 Bel: Normal Bel\n👔 Yaka Tipi: Bisiklet Yaka\n💪 Kol Boyu: Uzun\n👖 Paça Tipi: Boru Paça\n\n💡 Hediye fikri: Sevdiklerine rahatlık hediye etmek istersen pijama takımı her zaman doğru tercih.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nPijama seçerken desen mi, düz renk mi tercih edersin? 👇\n\n#pijama #pijamatakımı #evgiyim #morroicgiyim #trendyol",
+      "detaylar": [
+        [
+          "Renk",
+          "Bordo"
+        ],
+        [
+          "Beden",
+          "13-14 Yaş, 9-10 Yaş, 8-9 Yaş, 10-11 Yaş, 7-8 Yaş, S, 6-7 Yaş, M, XL, 5-6 Yaş"
+        ],
+        [
+          "Kumaş içeriği",
+          "100% Pamuk"
+        ],
+        [
+          "Kumaş tipi",
+          "Dokuma"
+        ],
+        [
+          "Kalıp",
+          "Regular"
+        ],
+        [
+          "Bel",
+          "Normal Bel"
+        ],
+        [
+          "Yaka Tipi",
+          "Bisiklet Yaka"
+        ],
+        [
+          "Kol Boyu",
+          "Uzun"
+        ],
+        [
+          "Paça Tipi",
+          "Boru Paça"
+        ]
+      ],
+      "gorsel": "media/2026-12-01-6-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-6-1.jpg",
+      "gorsel_urls": [
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-6-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-6-2.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-6-3.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-6-4.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-6-5.jpg"
+      ],
+      "manken_silindi": false,
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-6-hikaye.jpg",
+      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1924/prod/QC_PREP/20260702/10/88bab0cf-e5d6-37ff-8f3a-847333b348eb/1_org_zoom.jpg",
+      "link": "https://www.trendyol.com/arnetta/holidays-party-anne-kiz-100-pamuk-bordo-uzun-kol-pijama-takim-ar3732-a-v1-p-1163602842?merchantId=1123267&filterOverPriceListings=false"
+    },
+    {
+      "grup": "diger",
+      "marka": "Bolero",
+      "urun_id": "BLR-M41~Siyah",
+      "model": "BLR-M41",
+      "baslik": "Kadın Bambu Boxer Külot Siyah",
+      "kategori": "Boxer",
+      "fiyat": 199.99,
+      "liste_fiyat": 286.11,
+      "stok": 183,
+      "etiket": "%30 İNDİRİM",
+      "gorsel": "media/2026-11-29-7-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-29-7-1.jpg",
+      "gorsel_urls": [
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-29-7-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-29-7-2.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-29-7-3.jpg"
+      ],
+      "detaylar": [
+        [
+          "Renk",
+          "Siyah"
+        ],
+        [
+          "Beden",
+          "L, M, S, XL"
+        ],
+        [
+          "Kumaş içeriği",
+          "%95 Bambu - %5 Elastan"
+        ],
+        [
+          "Kumaş tipi",
+          "Örme"
+        ],
+        [
+          "Kalıp",
+          "Boxer"
+        ],
+        [
+          "Bel",
+          "Normal Bel"
+        ],
+        [
+          "Ek Özellik",
+          "Esnek"
+        ],
+        [
+          "Ürün Detayı",
+          "Lastikli"
+        ]
+      ],
+      "aciklama": "Kadın Bambu Boxer Külot Siyah\n\nGün boyu rahatlığın temeli doğru iç çamaşırından geçer.\n\nYumuşak bel lastiği iz bırakmaz, dikişleri tahriş etmez.\n\n✨ Ürün özellikleri\n🎨 Renk: Siyah\n📏 Beden: L, M, S, XL\n🧵 Kumaş içeriği: %95 Bambu - %5 Elastan\n🪡 Kumaş tipi: Örme\n👕 Kalıp: Boxer\n📐 Bel: Normal Bel\n✅ Ek Özellik: Esnek\n🔎 Ürün Detayı: Lastikli\n\n💡 Bakım: 40 derecede, benzer renklerle yıkayın; kumaş formunu korur.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nDüz renk mi, desenli mi? 👇\n\n#boxer #erkekboxer #erkekiçgiyim #kadıngiyim #morroicgiyim",
+      "link": "https://www.trendyol.com/bolero/kadin-bambu-boxer-ku-lot-siyah-p-989507999?merchantId=1123267&filterOverPriceListings=false",
+      "permalink": "https://www.instagram.com/reel/DgU8ZZxNfJ2/",
+      "kaynak_ref": "2026-11-29#16:30",
+      "saat": "12:00",
+      "durum": "bekliyor",
+      "tur": "hikaye",
+      "kaynak": "reels_tekrar",
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-29-7-1.jpg"
+    },
+    {
+      "saat": "13:00",
+      "durum": "bekliyor",
+      "tur": "gonderi",
+      "grup": "morro",
+      "marka": "MORRO",
+      "urun_id": "8985-1~Kahverengi",
+      "model": "8985-1",
+      "baslik": "Kadın Yüksek Bel Pileli Geniş Paça Krep Kumaş Pantolon Kahverengi",
+      "kategori": "Pantolon",
+      "fiyat": 599.9,
+      "liste_fiyat": 1500.0,
+      "stok": 250,
+      "etiket": "%60 İNDİRİM",
+      "aciklama": "Kadın Yüksek Bel Pileli Geniş Paça Krep Kumaş Pantolon Kahverengi\n\nRahatlığından ödün vermeden şık görünmek isteyenler için ✨\n\nAkışkan kumaşı vücuda yapışmadan düşer, boyu uzun ve ince gösterir. Gün boyu kırışmadan formunu korur.\n\n✨ Ürün özellikleri\n🎨 Renk: Çok Renkli\n📏 Beden: S, M, L, 2XL, XL\n🪡 Kumaş tipi: Örme\n👕 Kalıp: Pileli\n📐 Bel: Normal Bel\n👖 Paça Tipi: Geniş Paça\n\n💡 Geniş paça modelleri topuklu ayakkabıyla boyu daha uzun gösterir.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nOfiste mi, günlükte mi? Sen nerede giyerdin? 👇\n\n#kadınpantolon #pantolon #kombin #kadıngiyim #morro",
+      "detaylar": [
+        [
+          "Renk",
+          "Çok Renkli"
+        ],
+        [
+          "Beden",
+          "S, M, L, 2XL, XL"
+        ],
+        [
+          "Kumaş tipi",
+          "Örme"
+        ],
+        [
+          "Kalıp",
+          "Pileli"
+        ],
+        [
+          "Bel",
+          "Normal Bel"
+        ],
+        [
+          "Paça Tipi",
+          "Geniş Paça"
+        ]
+      ],
+      "gorsel": "media/2026-12-01-1-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-1-1.jpg",
+      "gorsel_urls": [
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-1-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-1-2.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-1-3.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-1-4.jpg"
+      ],
+      "manken_silindi": false,
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-1-hikaye.jpg",
+      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1993/prod/QC_ENRICHMENT/20261028/02/a1c076b4-4134-37d0-b95f-33848360345c/1_org_zoom.jpg",
+      "link": "https://www.trendyol.com/morro/kadin-yu-ksek-bel-pileli-genis-pac-a-krep-kumas-pantolon-kahverengi-p-1193781064?merchantId=1123267&filterOverPriceListings=false"
+    },
+    {
       "grup": "morro",
       "marka": "MORRO",
       "urun_id": "4445~Gri",
@@ -236,7 +241,11 @@
       "liste_fiyat": 1400.0,
       "stok": 500,
       "etiket": "MORRO",
-      "aciklama": "Erkek %100 Pamuk 6'lı Paket Kesik Atlet Gri\n\nBasic ama olmazsa olmaz 🤍\n\nPamuklu, nefes alan kumaşı teri emer, cildi rahatlatır; gün boyu ferah hissettirir.\n\n✨ Ürün özellikleri\n🎨 Renk: Gri\n📏 Beden: 2XL, S, XL, L, M\n🧵 Kumaş içeriği: %100 Pamuk\n🪡 Kumaş tipi: Örme\n📦 Paket içeriği: 6'lı\n👕 Kalıp: Regular\n👔 Yaka Tipi: Askılı Yaka\n💪 Kol Boyu: Kolsuz\n\n💡 İpucu: Gömlek altında ter izini önlemek için ince bir atlet en pratik çözüm.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nAtleti hangi mevsimde daha çok giyiyorsun? 👇\n\n#atlet #fanila #basic #erkekgiyim #morro",
+      "gorsel": "media/2026-11-30-3-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-3-1.jpg",
+      "gorsel_urls": [
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-3-1.jpg"
+      ],
       "detaylar": [
         [
           "Renk",
@@ -271,53 +280,91 @@
           "Kolsuz"
         ]
       ],
-      "gorsel": "media/2026-11-30-3-1.jpg",
-      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-3-1.jpg",
-      "gorsel_urls": [
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-3-1.jpg"
-      ],
-      "manken_silindi": false,
-      "hikaye_url": null,
-      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty2008/prod/QC_PREP/20261104/22/1ad24dcf-2250-39a9-9886-00cd344df258/1_org_zoom.jpg",
+      "aciklama": "Erkek %100 Pamuk 6'lı Paket Kesik Atlet Gri\n\nBasic ama olmazsa olmaz 🤍\n\nPamuklu, nefes alan kumaşı teri emer, cildi rahatlatır; gün boyu ferah hissettirir.\n\n✨ Ürün özellikleri\n🎨 Renk: Gri\n📏 Beden: 2XL, S, XL, L, M\n🧵 Kumaş içeriği: %100 Pamuk\n🪡 Kumaş tipi: Örme\n📦 Paket içeriği: 6'lı\n👕 Kalıp: Regular\n👔 Yaka Tipi: Askılı Yaka\n💪 Kol Boyu: Kolsuz\n\n💡 İpucu: Gömlek altında ter izini önlemek için ince bir atlet en pratik çözüm.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nAtleti hangi mevsimde daha çok giyiyorsun? 👇\n\n#atlet #fanila #basic #erkekgiyim #morro",
       "link": "https://www.trendyol.com/morro/erkek-100-pamuk-6-li-paket-kesik-atlet-gri-p-1231018224?merchantId=1123267&filterOverPriceListings=false",
-      "reels": true,
-      "paylasim_saati": "2026-11-30T21:32+03:00",
-      "media_id": "17892615345475859",
-      "permalink": "https://www.instagram.com/reel/DgYDglJB57T/"
-    }
-  ],
-  "yedekler": [
+      "permalink": "https://www.instagram.com/reel/DgYDglJB57T/",
+      "kaynak_ref": "2026-11-30#21:30",
+      "saat": "15:00",
+      "durum": "bekliyor",
+      "tur": "hikaye",
+      "kaynak": "reels_tekrar",
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-3-1.jpg"
+    },
     {
-      "saat": null,
-      "durum": "yedek",
+      "saat": "16:30",
+      "durum": "bekliyor",
       "tur": "gonderi",
-      "grup": "morro",
-      "marka": "MORRO",
-      "urun_id": "808-YKD~Yeşil",
-      "model": "808-YKD",
-      "baslik": "Bamboo Kadın Şortlu Pijama Takımı Mint Yeşil Koala Desenli Askılı Ev Giyim Seti",
-      "kategori": "Pijama Takımı",
-      "fiyat": 500.0,
-      "liste_fiyat": 500.0,
-      "stok": 199,
-      "etiket": "MORRO",
-      "aciklama": "Bamboo Kadın Şortlu Pijama Takımı Mint Yeşil Koala Desenli Askılı Ev Giyim Seti\n\nEvde geçen saatler en rahat haliyle geçmeli.\n\nYıkadıkça yumuşayan kumaşı ve dayanıklı dikişleriyle uzun süre ilk günkü gibi kalır.\n\n✨ Ürün özellikleri\n🎨 Renk: Yeşil\n📏 Beden: XL, M, L, 2XL\n🧵 Kumaş içeriği: Bambu\n🪡 Kumaş tipi: Örme\n👕 Kalıp: Regular\n📐 Bel: Normal Bel\n👔 Yaka Tipi: Dantel Yaka\n💪 Kol Boyu: Askılı\n👖 Paça Tipi: Kısa Paça\n\n💡 Bedenini seçerken rahat bir kullanım istiyorsan bir beden büyüğünü de değerlendirebilirsin.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nBu takımı kime hediye ederdin? Etiketle 👇\n\n#pijama #pijamatakımı #evgiyim #kadıngiyim #morro",
+      "grup": "diger",
+      "marka": "ALFASA",
+      "urun_id": "ALF25754~Siyah",
+      "model": "ALF25754",
+      "baslik": "Vivora Toplamalı Yarım Kol Yarı Kapalı Mayo",
+      "kategori": "Tesettür Mayo",
+      "fiyat": 1402.73,
+      "liste_fiyat": 2250.0,
+      "stok": 30,
+      "etiket": "%38 İNDİRİM",
+      "aciklama": "Vivora Toplamalı Yarım Kol Yarı Kapalı Mayo\n\nGünlük hayatın vazgeçilmez parçası.\n\nKaliteli kumaşı ve özenli dikişleriyle uzun süre ilk günkü gibi kalır.\n\n✨ Ürün özellikleri\n🎨 Renk: Siyah\n📏 Beden: XL, M, 2XL, L, 3XL, S\n🪡 Kumaş tipi: Dokuma\n💪 Kol Boyu: Kısa\n\n💡 Bakım: Düşük ısıda, benzer renklerle yıkamak ürünün ömrünü uzatır.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nBu ürünü kime hediye ederdin? Etiketle 👇\n\n#içgiyim #evgiyim #rahatgiyim #morroicgiyim #trendyol",
       "detaylar": [
         [
           "Renk",
-          "Yeşil"
+          "Siyah"
         ],
         [
           "Beden",
-          "XL, M, L, 2XL"
-        ],
-        [
-          "Kumaş içeriği",
-          "Bambu"
+          "XL, M, 2XL, L, 3XL, S"
         ],
         [
           "Kumaş tipi",
-          "Örme"
+          "Dokuma"
+        ],
+        [
+          "Kol Boyu",
+          "Kısa"
+        ]
+      ],
+      "gorsel": "media/2026-12-01-7-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-7-1.jpg",
+      "gorsel_urls": [
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-7-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-7-2.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-7-3.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-7-4.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-7-5.jpg"
+      ],
+      "manken_silindi": false,
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-7-hikaye.jpg",
+      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1807/prod/QC_ENRICHMENT/20251229/17/7772d7ec-24cb-342d-81e3-6e8b1505d794/1_org_zoom.jpg",
+      "link": "https://www.trendyol.com/alfasa/vivora-toplamali-yarim-kol-yari-kapali-mayo-p-902082712?merchantId=1123267&filterOverPriceListings=false"
+    },
+    {
+      "grup": "diger",
+      "marka": "Pierre Cardin",
+      "urun_id": "H-PC6125~Kırmızı",
+      "model": "H-PC6125",
+      "baslik": "Penye Kısakol Pijama Takım H-PC6125",
+      "kategori": "Pijama Takımı",
+      "fiyat": 1286.99,
+      "liste_fiyat": 1999.0,
+      "stok": 15,
+      "etiket": "%36 İNDİRİM",
+      "gorsel": "media/2026-11-28-7-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-28-7-1.jpg",
+      "gorsel_urls": [
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-28-7-1.jpg"
+      ],
+      "detaylar": [
+        [
+          "Renk",
+          "Kırmızı"
+        ],
+        [
+          "Beden",
+          "XL, 2XL, L, M, S"
+        ],
+        [
+          "Kumaş tipi",
+          "Dokuma"
         ],
         [
           "Kalıp",
@@ -329,34 +376,85 @@
         ],
         [
           "Yaka Tipi",
-          "Dantel Yaka"
+          "Bisiklet Yaka"
         ],
         [
           "Kol Boyu",
-          "Askılı"
+          "Kısa"
         ],
         [
           "Paça Tipi",
-          "Kısa Paça"
+          "Düz Paça"
         ]
       ],
-      "gorsel": "media/2026-11-30-4-1.jpg",
-      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-4-1.jpg",
-      "gorsel_urls": [
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-4-1.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-4-2.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-4-3.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-4-4.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-4-5.jpg"
-      ],
-      "manken_silindi": false,
-      "hikaye_url": null,
-      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1857/prod/QC_PREP/20260420/12/05f9e4d0-49d8-3825-8a63-49cf199997e5/1_org_zoom.jpg",
-      "link": "https://www.trendyol.com/morro/bamboo-kadin-s-ortlu-pijama-takimi-mint-yes-il-koala-desenli-askili-ev-giyim-seti-p-1135598713?merchantId=1123267&filterOverPriceListings=false"
+      "aciklama": "Penye Kısakol Pijama Takım H-PC6125\n\nGüzel bir uykunun sırrı doğru pijamada.\n\nYumuşak dokusu ve rahat kalıbıyla hem uyurken hem de evde vakit geçirirken üzerinde olduğunu unutursun.\n\n✨ Ürün özellikleri\n🎨 Renk: Kırmızı\n📏 Beden: XL, 2XL, L, M, S\n🪡 Kumaş tipi: Dokuma\n👕 Kalıp: Regular\n📐 Bel: Normal Bel\n👔 Yaka Tipi: Bisiklet Yaka\n💪 Kol Boyu: Kısa\n👖 Paça Tipi: Düz Paça\n\n💡 Bakım: 30 derecede, benzer renklerle yıkayıp asarak kurutursan kumaşı uzun ömürlü olur.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nBu takımı kime hediye ederdin? Etiketle 👇\n\n#pijama #pijamatakımı #evgiyim #morroicgiyim #trendyol",
+      "link": "https://www.trendyol.com/pierre-cardin/penye-kisakol-pijama-takim-h-pc6125-p-1104990739?merchantId=1123267&filterOverPriceListings=false",
+      "permalink": "https://www.instagram.com/reel/DgSXkGQh5lb/",
+      "kaynak_ref": "2026-11-28#16:30",
+      "saat": "18:00",
+      "durum": "bekliyor",
+      "tur": "hikaye",
+      "kaynak": "reels_tekrar",
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-28-7-1.jpg"
     },
     {
-      "saat": null,
-      "durum": "yedek",
+      "saat": "19:30",
+      "durum": "bekliyor",
+      "tur": "gonderi",
+      "grup": "morro",
+      "marka": "MORRO",
+      "urun_id": "T789-9~Çok Renkli",
+      "model": "T789-9",
+      "baslik": "6'lı Avantaj Paketi Kadın Siyah Yüksek Bel Toparlayıcı Tayt - Korse Etkili Günlük Tayt Seti",
+      "kategori": "Tayt",
+      "fiyat": 2400.0,
+      "liste_fiyat": 2400.0,
+      "stok": 1837,
+      "etiket": "MORRO",
+      "aciklama": "6'lı Avantaj Paketi Kadın Siyah Yüksek Bel Toparlayıcı Tayt - Korse Etkili Günlük Tayt Seti\n\nTaytın iyisi giyildiğini unutturandır.\n\nHafif dokusu sayesinde hem spor salonunda hem evde hem de elbise altında rahatlıkla kullanılır.\n\n✨ Ürün özellikleri\n🎨 Renk: Siyah\n📏 Beden: 2XL, 6XL, 3XL, L, XL, 5XL, M, 7XL, S, 4XL\n👕 Kalıp: Tayt\n📐 Bel: Yüksek Bel\n👖 Paça Tipi: Dar Paça\n\n💡 Kısa taytları elbise ve etek altına giyerek hem rahat edebilir hem de sürtünmeyi önleyebilirsin.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nTaytını en çok nerede giyiyorsun: sporda mı, evde mi, sokakta mı? Yorumlara yaz 👇\n\n#tayt #kadıntayt #sportayt #kadıngiyim #morro",
+      "detaylar": [
+        [
+          "Renk",
+          "Siyah"
+        ],
+        [
+          "Beden",
+          "2XL, 6XL, 3XL, L, XL, 5XL, M, 7XL, S, 4XL"
+        ],
+        [
+          "Kumaş tipi",
+          "Belirtilmemiş"
+        ],
+        [
+          "Kalıp",
+          "Tayt"
+        ],
+        [
+          "Bel",
+          "Yüksek Bel"
+        ],
+        [
+          "Paça Tipi",
+          "Dar Paça"
+        ]
+      ],
+      "gorsel": "media/2026-12-01-2-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-2-1.jpg",
+      "gorsel_urls": [
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-2-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-2-2.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-2-3.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-2-4.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-2-5.jpg"
+      ],
+      "manken_silindi": false,
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-2-hikaye.jpg",
+      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1947/prod/QC_PREP/20260826/18/b7ed10ee-6bf2-3b5a-bf2b-5c2b932d869b/1_org_zoom.jpg",
+      "link": "https://www.trendyol.com/morro/6-li-avantaj-paketi-kadin-siyah-yu-ksek-bel-toparlayici-tayt-korse-etkili-gu-nlu-k-tayt-seti-p-1191608494?merchantId=1123267&filterOverPriceListings=false"
+    },
+    {
+      "saat": "21:30",
+      "durum": "bekliyor",
       "tur": "gonderi",
       "grup": "morro",
       "marka": "MORRO",
@@ -366,9 +464,9 @@
       "kategori": "Büyük Beden Pijama Altı",
       "fiyat": 743.09,
       "liste_fiyat": 743.09,
-      "stok": 526,
+      "stok": 524,
       "etiket": "MORRO",
-      "aciklama": "Yumuşak Dokulu Kadife Pantolon Büyük Beden Füme\n\nEvde geçen saatler en rahat haliyle geçmeli.\n\nNefes alan pamuklu kumaşı terletmez, cildi tahriş etmez; gece boyu rahat bir uyku sağlar.\n\n✨ Ürün özellikleri\n🎨 Renk: Füme, Açık yeşil, Petrol, Siyah, Bej, Lila\n📏 Beden: 5XL, 4XL, 6XL, 3XL, 2XL, 2\n🧵 Kumaş içeriği: Polyester\n🪡 Kumaş tipi: Dokuma\n👕 Kalıp: Jogger\n📐 Bel: Lastikli\n👖 Paça Tipi: Lastikli Paça\n\n💡 Hediye fikri: Sevdiklerine rahatlık hediye etmek istersen pijama takımı her zaman doğru tercih.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nUzun kollu mu, kısa kollu mu? Kışın hangisiyle uyuyorsun? 👇\n\n#pijama #pijamatakımı #evgiyim #morro #morroicgiyim",
+      "aciklama": "Yumuşak Dokulu Kadife Pantolon Büyük Beden Füme\n\nSoğuk akşamlarda içini ısıtacak bir pijama takımı arayanlara 🌙\n\nNefes alan pamuklu kumaşı terletmez, cildi tahriş etmez; gece boyu rahat bir uyku sağlar.\n\n✨ Ürün özellikleri\n🎨 Renk: Füme, Açık yeşil, Petrol, Siyah, Bej, Lila\n📏 Beden: 5XL, 4XL, 6XL, 3XL, 2XL, 2\n🧵 Kumaş içeriği: Polyester\n🪡 Kumaş tipi: Dokuma\n👕 Kalıp: Jogger\n📐 Bel: Lastikli\n👖 Paça Tipi: Lastikli Paça\n\n💡 Bakım: 30 derecede, benzer renklerle yıkayıp asarak kurutursan kumaşı uzun ömürlü olur.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nPijama seçerken desen mi, düz renk mi tercih edersin? 👇\n\n#pijama #pijamatakımı #evgiyim #morro #morroicgiyim",
       "detaylar": [
         [
           "Renk",
@@ -399,19 +497,149 @@
           "Lastikli Paça"
         ]
       ],
-      "gorsel": "media/2026-11-30-5-1.jpg",
-      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-5-1.jpg",
+      "gorsel": "media/2026-12-01-3-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-3-1.jpg",
       "gorsel_urls": [
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-5-1.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-5-2.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-5-3.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-5-4.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-5-5.jpg"
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-3-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-3-2.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-3-3.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-3-4.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-3-5.jpg"
       ],
       "manken_silindi": false,
-      "hikaye_url": null,
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-3-hikaye.jpg",
       "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1984/prod/QC_PREP/20261019/01/b61230af-1ac8-3449-b2ad-9b67dc4b20f1/1_org_zoom.jpg",
       "link": "https://www.trendyol.com/morro/yumus-ak-dokulu-kadife-pantolon-bu-yu-k-beden-fu-me-p-1218653511?merchantId=1123267&filterOverPriceListings=false"
+    }
+  ],
+  "yedekler": [
+    {
+      "saat": null,
+      "durum": "yedek",
+      "tur": "gonderi",
+      "grup": "morro",
+      "marka": "MORRO",
+      "urun_id": "808-BCD~Beyaz",
+      "model": "808-BCD",
+      "baslik": "Bamboo Kadın Şortlu Pijama Takımı Beyaz Çilek Desenli Yazlık Meyve Temalı Ev Giyim Seti",
+      "kategori": "Pijama Takımı",
+      "fiyat": 500.0,
+      "liste_fiyat": 500.0,
+      "stok": 192,
+      "etiket": "MORRO",
+      "aciklama": "Bamboo Kadın Şortlu Pijama Takımı Beyaz Çilek Desenli Yazlık Meyve Temalı Ev Giyim Seti\n\nGüzel bir uykunun sırrı doğru pijamada.\n\nNefes alan pamuklu kumaşı terletmez, cildi tahriş etmez; gece boyu rahat bir uyku sağlar.\n\n✨ Ürün özellikleri\n🎨 Renk: Beyaz\n📏 Beden: L, M, XL, 2XL\n🧵 Kumaş içeriği: Bambu\n🪡 Kumaş tipi: Örme\n👕 Kalıp: Regular\n📐 Bel: Normal Bel\n👔 Yaka Tipi: Dantel Yaka\n💪 Kol Boyu: Askılı\n👖 Paça Tipi: Paçasız\n\n💡 Bakım: 30 derecede, benzer renklerle yıkayıp asarak kurutursan kumaşı uzun ömürlü olur.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nUzun kollu mu, kısa kollu mu? Kışın hangisiyle uyuyorsun? 👇\n\n#pijama #pijamatakımı #evgiyim #kadıngiyim #morro",
+      "detaylar": [
+        [
+          "Renk",
+          "Beyaz"
+        ],
+        [
+          "Beden",
+          "L, M, XL, 2XL"
+        ],
+        [
+          "Kumaş içeriği",
+          "Bambu"
+        ],
+        [
+          "Kumaş tipi",
+          "Örme"
+        ],
+        [
+          "Kalıp",
+          "Regular"
+        ],
+        [
+          "Bel",
+          "Normal Bel"
+        ],
+        [
+          "Yaka Tipi",
+          "Dantel Yaka"
+        ],
+        [
+          "Kol Boyu",
+          "Askılı"
+        ],
+        [
+          "Paça Tipi",
+          "Paçasız"
+        ]
+      ],
+      "gorsel": "media/2026-12-01-4-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-4-1.jpg",
+      "gorsel_urls": [
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-4-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-4-2.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-4-3.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-4-4.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-4-5.jpg"
+      ],
+      "manken_silindi": false,
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-4-hikaye.jpg",
+      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1858/prod/QC_PREP/20260420/12/671533bb-e36d-3479-a84a-2f806ea521e0/1_org_zoom.jpg",
+      "link": "https://www.trendyol.com/morro/bamboo-kadin-s-ortlu-pijama-takimi-beyaz-c-ilek-desenli-yazlik-meyve-temali-ev-giyim-seti-p-1135598935?merchantId=1123267&filterOverPriceListings=false"
+    },
+    {
+      "saat": null,
+      "durum": "yedek",
+      "tur": "gonderi",
+      "grup": "morro",
+      "marka": "MORRO",
+      "urun_id": "3336-1~Yeşil",
+      "model": "3336-1",
+      "baslik": "Kadın Büyük Beden Beli Lastikli Bağcıklı Bol Paça Rahat Kesim Pijama Altı Yeşil",
+      "kategori": "Büyük Beden Pijama Takımı",
+      "fiyat": 1100.0,
+      "liste_fiyat": 1100.0,
+      "stok": 800,
+      "etiket": "MORRO",
+      "aciklama": "Kadın Büyük Beden Beli Lastikli Bağcıklı Bol Paça Rahat Kesim Pijama Altı Yeşil\n\nSoğuk akşamlarda içini ısıtacak bir pijama takımı arayanlara 🌙\n\nYıkadıkça yumuşayan kumaşı ve dayanıklı dikişleriyle uzun süre ilk günkü gibi kalır.\n\n✨ Ürün özellikleri\n🎨 Renk: Çok Renkli\n📏 Beden: 6, 5, 7, 8\n🪡 Kumaş tipi: Dokuma\n👕 Kalıp: Büyük Beden\n📐 Bel: Lastikli\n👔 Yaka Tipi: Boyundan Bağlamalı\n💪 Kol Boyu: Uzun\n👖 Paça Tipi: Bol Paça\n\n💡 Bedenini seçerken rahat bir kullanım istiyorsan bir beden büyüğünü de değerlendirebilirsin.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nUzun kollu mu, kısa kollu mu? Kışın hangisiyle uyuyorsun? 👇\n\n#pijama #pijamatakımı #evgiyim #kadıngiyim #morro",
+      "detaylar": [
+        [
+          "Renk",
+          "Çok Renkli"
+        ],
+        [
+          "Beden",
+          "6, 5, 7, 8"
+        ],
+        [
+          "Kumaş tipi",
+          "Dokuma"
+        ],
+        [
+          "Kalıp",
+          "Büyük Beden"
+        ],
+        [
+          "Bel",
+          "Lastikli"
+        ],
+        [
+          "Yaka Tipi",
+          "Boyundan Bağlamalı"
+        ],
+        [
+          "Kol Boyu",
+          "Uzun"
+        ],
+        [
+          "Paça Tipi",
+          "Bol Paça"
+        ]
+      ],
+      "gorsel": "media/2026-12-01-5-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-5-1.jpg",
+      "gorsel_urls": [
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-5-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-5-2.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-5-3.jpg"
+      ],
+      "manken_silindi": false,
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-5-hikaye.jpg",
+      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1969/prod/QC_PREP/20261002/23/7118080b-cc3f-3101-a0d5-f64d4269cd83/1_org_zoom.jpg",
+      "link": "https://www.trendyol.com/morro/kadin-bu-yu-k-beden-beli-lastikli-bag-cikli-bol-pac-a-rahat-kesim-pijama-alti-yes-il-p-1208550410?merchantId=1123267&filterOverPriceListings=false"
     },
     {
       "saat": null,
@@ -425,9 +653,9 @@
       "kategori": "Boxer",
       "fiyat": 416.45,
       "liste_fiyat": 599.0,
-      "stok": 19,
+      "stok": 18,
       "etiket": "%30 İNDİRİM",
-      "aciklama": "Erkek Mikro Modal Boxer Siyah\n\nKonforu hissettiren, varlığını unutturan boxer.\n\nÇoklu paket seçeneğiyle hem ekonomik hem her gün için hazır.\n\n✨ Ürün özellikleri\n🎨 Renk: Siyah\n📏 Beden: L, 2XL\n🧵 Kumaş içeriği: %90 MicroModal  - %10 Elastan\n🪡 Kumaş tipi: Örme\n👕 Kalıp: Boxer\n📐 Bel: Normal Bel\n✅ Ek Özellik: Esnek\n🔎 Ürün Detayı: Lastikli\n\n💡 İpucu: Bedeninizi seçerken bel ölçünüzü baz alın; rahat kalıbı gün boyu konfor sağlar.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nKime hediye ederdin? Etiketle 👇\n\n#boxer #erkekboxer #erkekiçgiyim #erkekgiyim #morroicgiyim",
+      "aciklama": "Erkek Mikro Modal Boxer Siyah\n\nErkek iç giyimde rahatlık ve kalite bir arada.\n\nEsnek ve nefes alan kumaşı terletmez, sıkmaz; gün boyu yerinde durur.\n\n✨ Ürün özellikleri\n🎨 Renk: Siyah\n📏 Beden: L, 2XL\n🧵 Kumaş içeriği: %90 MicroModal  - %10 Elastan\n🪡 Kumaş tipi: Örme\n👕 Kalıp: Boxer\n📐 Bel: Normal Bel\n✅ Ek Özellik: Esnek\n🔎 Ürün Detayı: Lastikli\n\n💡 Hediye fikri: Babaya, eşe, abiye pratik ve işe yarar bir hediye.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nKime hediye ederdin? Etiketle 👇\n\n#boxer #erkekboxer #erkekiçgiyim #erkekgiyim #morroicgiyim",
       "detaylar": [
         [
           "Renk",
@@ -462,17 +690,17 @@
           "Lastikli"
         ]
       ],
-      "gorsel": "media/2026-11-30-8-1.jpg",
-      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-8-1.jpg",
+      "gorsel": "media/2026-12-01-8-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-8-1.jpg",
       "gorsel_urls": [
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-8-1.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-8-2.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-8-3.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-8-4.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-8-5.jpg"
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-8-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-8-2.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-8-3.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-8-4.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-8-5.jpg"
       ],
       "manken_silindi": false,
-      "hikaye_url": null,
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-8-hikaye.jpg",
       "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1929/prod/QC_PREP/20260811/13/7626ca70-96a4-3428-8c61-7196c6580976/1_org_zoom.jpg",
       "link": "https://www.trendyol.com/bolero/erkek-mikro-modal-boxer-siyah-p-985383135?merchantId=1123267&filterOverPriceListings=false"
     },
@@ -481,58 +709,58 @@
       "durum": "yedek",
       "tur": "gonderi",
       "grup": "diger",
-      "marka": "İncili",
-      "urun_id": "BYN-6236-FASILA~Çok Renkli",
-      "model": "BYN-6236-FASILA",
-      "baslik": "Kadın Penye Yarım Balıkçı Kolsuz Atlet – Boğazlı İçlik, Yumuşak ve Nefes Alan Kumaş",
-      "kategori": "Atlet",
-      "fiyat": 288.13,
-      "liste_fiyat": 331.65,
-      "stok": 787,
-      "etiket": "%13 İNDİRİM",
-      "aciklama": "Kadın Penye Yarım Balıkçı Kolsuz Atlet – Boğazlı İçlik, Yumuşak ve Nefes Alan Kumaş\n\nKışın üşümeden, kat kat giyinmeden sıcak kalmanın en kolay yolu.\n\nDışarıda çalışanlar, kış sporu yapanlar ve üşümeyi sevmeyenler için ideal bir ilk katman.\n\n✨ Ürün özellikleri\n🎨 Renk: Siyah\n📏 Beden: M, XL, L, 2XL\n🧵 Kumaş içeriği: Pamuk Polyester\n👕 Kalıp: Slim Fit\n💪 Kol Boyu: Kısa\n✅ Ek Özellik: Esnek\n\n💡 İpucu: İçliği tene temas eden ilk katman olarak giy; üzerine bir kat yeterli olur.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nİçlik giymeden kışı geçirebilenler var mı? 👇\n\n#termaliçlik #içlik #kışgiyim #kadıngiyim #morroicgiyim",
+      "marka": "Bolero",
+      "urun_id": "BLR-B82-8~Siyah",
+      "model": "BLR-B82-8",
+      "baslik": "Kadın 3'lü Premium Lazer Kesim Babet Çorap Siyah",
+      "kategori": "Çorap",
+      "fiyat": 434.61,
+      "liste_fiyat": 550.0,
+      "stok": 49,
+      "etiket": "%21 İNDİRİM",
+      "aciklama": "Kadın 3'lü Premium Lazer Kesim Babet Çorap Siyah\n\nAyaklarını sıcak ve rahat tutmanın en kolay yolu.\n\nNefes alan kumaşı ayağı terletmez, gün boyu kuru ve rahat tutar.\n\n✨ Ürün özellikleri\n🎨 Renk: Çok Renkli\n📏 Beden: 36 - 40\n🧵 Kumaş içeriği: 50% Poliamid, 50% Pamuk\n🪡 Kumaş tipi: Örme\n📦 Paket içeriği: 3'lü\n✅ Ek Özellik: Esnek\n🔎 Ürün Detayı: Mevcut Değil\n\n💡 İpucu: Babet çoraplar spor ayakkabı ve loafer içinde görünmeden konfor sağlar.\n\n🛒 Trendyol'da Morro mağazamızda ve morro.com.tr'de. Link profilde!\n\nKışın kalın çorap mı, ince çorap mı? 👇\n\n#çorap #çoraptasarım #babetçorap #kadıngiyim #morroicgiyim",
       "detaylar": [
         [
           "Renk",
-          "Siyah"
+          "Çok Renkli"
         ],
         [
           "Beden",
-          "M, XL, L, 2XL"
+          "36 - 40"
         ],
         [
           "Kumaş içeriği",
-          "Pamuk Polyester"
+          "50% Poliamid, 50% Pamuk"
         ],
         [
           "Kumaş tipi",
-          "Belirtilmemiş"
+          "Örme"
         ],
         [
-          "Kalıp",
-          "Slim Fit"
-        ],
-        [
-          "Kol Boyu",
-          "Kısa"
+          "Paket içeriği",
+          "3'lü"
         ],
         [
           "Ek Özellik",
           "Esnek"
+        ],
+        [
+          "Ürün Detayı",
+          "Mevcut Değil"
         ]
       ],
-      "gorsel": "media/2026-11-30-9-1.jpg",
-      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-9-1.jpg",
+      "gorsel": "media/2026-12-01-9-1.jpg",
+      "gorsel_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-9-1.jpg",
       "gorsel_urls": [
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-9-1.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-9-2.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-9-3.jpg",
-        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-11-30-9-4.jpg"
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-9-1.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-9-2.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-9-3.jpg",
+        "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-9-4.jpg"
       ],
       "manken_silindi": false,
-      "hikaye_url": null,
-      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1855/prod/QC_ENRICHMENT/20260414/12/f9496b71-8188-3707-a591-43c9be3fdf96/1_org_zoom.jpg",
-      "link": "https://www.trendyol.com/i-ncili/kadin-penye-yarim-balikc-i-kolsuz-atlet-bog-azli-i-c-lik-yumus-ak-ve-nefes-alan-kumas-p-1103519575?merchantId=1123267&filterOverPriceListings=false"
+      "hikaye_url": "https://raw.githubusercontent.com/morrotekstil/morro-instagram/main/media/2026-12-01-9-hikaye.jpg",
+      "kaynak_gorsel": "https://cdn.dsmcdn.com/ty1915/prod/QC_PREP/20260731/17/b1caa340-96d2-325b-9c9f-503a6a2643b3/1_org_zoom.jpg",
+      "link": "https://www.trendyol.com/bolero/kadin-3-lu-premium-lazer-kesim-babet-c-orap-siyah-p-1178228083?merchantId=1123267&filterOverPriceListings=false"
     }
   ],
   "fiyat_degisiklikleri": [
@@ -563,13 +791,6 @@
       "paylasilan_fiyat": 1023.57,
       "guncel_fiyat": 1009.69,
       "instagram": "https://www.instagram.com/reel/DgC_wpIE4s9/"
-    },
-    {
-      "baslik": "Lazer Kesim Dikişsiz Çıtçıtlı Destekleyici Sütyen Siyah",
-      "paylasim_tarihi": "2026-11-21",
-      "paylasilan_fiyat": 703.89,
-      "guncel_fiyat": 681.8,
-      "instagram": "https://www.instagram.com/reel/Df_thnhgrmD/"
     },
     {
       "baslik": "Erkek Yün Havlu Lambswool Çorap Lacivert",
@@ -822,32 +1043,8 @@
       "paylasilan_fiyat": 1021.56,
       "guncel_fiyat": 1240.88,
       "instagram": "https://www.instagram.com/p/DfM5nBEG-Rs/"
-    },
-    {
-      "baslik": "Penye Kısakol Pijama Takım LK-PC6125",
-      "paylasim_tarihi": "2026-10-31",
-      "paylasilan_fiyat": 1363.62,
-      "guncel_fiyat": 1405.8,
-      "instagram": null
-    },
-    {
-      "baslik": "Erkek Uzun Kollu Bisiklet Yaka Üç Iplik Paçası Lastikli Eşofman Takımı-6112",
-      "paylasim_tarihi": "2026-10-31",
-      "paylasilan_fiyat": 1857.23,
-      "guncel_fiyat": 2685.44,
-      "instagram": "https://www.instagram.com/p/DfJrirGlgwB/"
-    },
-    {
-      "baslik": "Kadın Kışlık Termal Çorap Antrasit",
-      "paylasim_tarihi": "2026-10-31",
-      "paylasilan_fiyat": 310.46,
-      "guncel_fiyat": 316.8,
-      "instagram": null
     }
   ],
-  "stoktaki_urun_sayisi": 380,
-  "notlar": [
-    "Instagram token'ı yenilendi",
-    "Hikayeler duraklatıldı (2026-11-01 – 2026-11-30), sadece gönderiler paylaşılıyor"
-  ]
+  "stoktaki_urun_sayisi": 378,
+  "notlar": []
 }
