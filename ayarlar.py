@@ -52,7 +52,9 @@ HIKAYE = True
 # Bu aralıkta ne sadece-hikaye saatleri ne de gönderinin yanındaki hikaye paylaşılır;
 # bitiş tarihinden sonra hikayeler kendiliğinden geri açılır. Kapatmak için None yap.
 # Adem, 8 Kasım 2026: "hikayeler Kasım ayı boyunca dursun".
-HIKAYE_DURAKLAT = ("2026-11-01", "2026-11-30")
+# Adem, 1 Aralık 2026: eski videolar hikâyede tekrar paylaşılmasın; Aralık hikâyeleri
+# elle (Business Suite) planlanıyor. Bu yüzden duraklatma 31 Aralık'a uzatıldı.
+HIKAYE_DURAKLAT = ("2026-11-01", "2026-12-31")
 
 
 def hikaye_acik(tarih=None):
